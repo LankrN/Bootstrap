@@ -1,0 +1,159 @@
+:root {
+    --color1: #006ab1;
+    --color2: #2e95fd;
+    --color3: #4d9af8;
+    --color4: #ffd900;
+    --color5: #008df9;
+    --color6: #000000;
+    --color7: #ffffff;
+}
+
+.embed-container { position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color:var(--color1);
+}
+
+.nav-item a {
+    color: aliceblue;
+    z-index: 10;
+}
+
+.nav-item a:hover {
+    color: var(--color4);
+}
+
+.embed-container iframe, .embed-container object, .embed-container embed { 
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+@font-face {
+    font-family: "Uncage";
+    src: url("../fout/ofont.ru_Uncage.ttf");
+    font-family: "Hero";
+    src: url("../fout/ofont.ru_Hero.ttf");
+}
+
+h1, h2, h3 {
+    font-family: Uncage;
+}
+
+a, h4, h5 ,p {
+    font-family: Hero ;
+}
+
+header, footer, section {
+    padding: 100px 0;
+}
+
+header {
+    padding: 200px 0;
+}
+
+header, footer {
+    background: linear-gradient(to right, var(--color1) 0%,var(--color2) 64%,var(--color3) 100%);
+}
+
+.btn {
+    background-color: var(--color3);
+    width: 150px;
+    height: 60px;
+    border: 2px solid white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin: 30px auto 30px;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background-color: var(--color4);
+    border: 1px solid black;
+}
+
+.about, .shedule, .author {
+    background-color: #eee;
+}
+
+.itd_sircle {
+    margin: 0 auto 15px;
+    width: 70px;
+    height: 70px;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.line {
+    width: 100px;
+    height: 3px;
+    background-color: var(--color2);
+    margin: 15px auto 30px;
+
+}
+
+.color5 {
+    color: var(--color5);
+}
+
+.color2 {
+    color: var(--color2);
+}
+
+.bg5 {
+    color: var(--color5);
+}
+
+.bg2 {
+    color: var(--color2);
+}
+
+.itd_icon-svg {
+    width: 50px;
+}
+
+.forwhom h5, .learning h5 {
+    padding: 50px;
+    border: 3px solid var(--color2);
+}
+
+/*Аккордион*/
+.accordion-button:not(.collapsed) {
+    color: black;
+    background-color: var(--color7);
+    border: 3px solid black;
+}
+
+.author {
+    padding-bottom: 0;
+}
+
+.itd_img {
+    max-width: 260px;
+}
+
+.btn-min {
+    margin: 5px;
+    padding: 10px;
+    border-radius: 3px;
+    border: #000000 2px solid;
+}
+
+.btn-min:hover {
+    background-color: var(--color4);
+}
